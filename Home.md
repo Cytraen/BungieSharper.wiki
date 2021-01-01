@@ -1,7 +1,7 @@
 Welcome to the BungieSharper wiki!
 
 ## Getting Started
-BungieSharper supports .NET Standard 2.0/2.1 and .NET Core 2.1/3.1.  
+BungieSharper supports .NET Standard 2.0/2.1, .NET Core 2.1/3.1, and .NET 5.0.  
 BungieSharper is available on NuGet [here.](https://www.nuget.org/packages/BungieSharper)
 
 ### Steps:

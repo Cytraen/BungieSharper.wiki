@@ -13,6 +13,6 @@ BungieSharper is available on NuGet [here.](https://www.nuget.org/packages/Bungi
   - The current maximum Bungie allows is 25 requests/second to my knowledge.
     - BungieSharper thus has a hardcoded maximum of 25 req/sec.
   - The default maximum is 15 requests/second.
-- Use `BungieApiClient.ClientEndpoints.{endpoint name}`
+- Use `{BungieApiClient instance}.ApiEndpoints.{endpoint name}` (e.g. `bungieClient.ApiEndpoints.Destiny2_SearchDestinyPlayer`)
 
 From this point on, Bungie's documentation is pretty much all you'll need.

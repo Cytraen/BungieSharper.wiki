@@ -1,8 +1,8 @@
 Welcome to the BungieSharper wiki!
 
 ## Getting Started
-BungieSharper supports .NET Standard 2.0/2.1, .NET Core 2.1/3.1, and .NET 5.0.  
-BungieSharper is available on NuGet [here.](https://www.nuget.org/packages/BungieSharper)
+BungieSharper supports .NET 5.0. Versions before 0.7.0 additionally support .NET Standard 2.0/2.1 and .NET Core 2.1/3.1.  
+It's available on [NuGet,](https://www.nuget.org/packages/BungieSharper) [GitHub Packages,](https://github.com/ashakoor/BungieSharper/packages/) [the releases page](https://github.com/ashakoor/BungieSharper/releases) or as artifacts from [GH Actions.](https://github.com/ashakoor/BungieSharper/actions/workflows/main.yml)
 
 ### Steps:
 - Add a reference to BungieSharper from your project, via NuGet, source, or build artifact.
@@ -16,4 +16,5 @@ BungieSharper is available on NuGet [here.](https://www.nuget.org/packages/Bungi
 - Use `{BungieApiClient instance}.ApiEndpoints.{endpoint name}`
   - e.g. `bungieClient.ApiEndpoints.Destiny2_SearchDestinyPlayer`
 
-From this point on, Bungie's documentation is pretty much all you'll need.
+From this point on, [Bungie's documentation](https://bungie-net.github.io/multi/index.html) is pretty much all you'll need.  
+For completeness, BungieSharper also includes Bungie's documentation 

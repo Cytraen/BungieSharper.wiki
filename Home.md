@@ -8,17 +8,9 @@ It's available on [NuGet,](https://www.nuget.org/packages/BungieSharper) [GitHub
 
 ### Usage:
 - Add a reference to BungieSharper from your project, via NuGet, source, or build artifact.
-- Create a new instance of `BungieSharper.Client.BungieApiClient`
-- Pass an API key from [Bungie's application portal](https://www.bungie.net/en/Application/) to the client
-  - This can be done via constructor or `{client instance}.SetApiKey`
-- **[Recommended]** pass in a User-Agent string to the constructor or `{client instance}.SetUserAgent`
-  - For example, `Mozilla/5.0 (Windows NT 6.1; Win64; x64; rv:47.0) Gecko/20100101 Firefox/47.0`
-  - BungieSharper will include itself at the end of any User-Agent you set, like how most modern browsers include extensions
-  - The UA set in the tests is: `BungieSharper.Tests/0.8.0 (+github.com/ashakoor/BungieSharper)`
-- [Optional] Change the rate limit on the client.
-  - The current maximum Bungie allows is 25 requests/second to my knowledge.
-  - BungieSharper has a hardcoded maximum of 50 req/sec, and will throw an exception if you try to go over that.
-  - The default maximum is 10 requests/second.
+- Create a new instance of [`BungieSharper.Client.BungieClientConfig`](https://github.com/ashakoor/BungieSharper/blob/main/BungieSharper/Client/BungieClientConfig.cs) and populate properties as needed via [object initialization.](https://docs.microsoft.com/en-us/dotnet/csharp/programming-guide/classes-and-structs/how-to-initialize-objects-by-using-an-object-initializer)
+  - You **must** pass an API key. You can get one [here.](https://www.bungie.net/en/Application/)
+- Create a new instance of `BungieSharper.Client.BungieApiClient`, passing the `BungieClientConfig` in the constructor
 - Use `{BungieApiClient instance}.Api.{endpoint name}`
   - e.g. `bungieClient.Api.Destiny2_SearchDestinyPlayer`
 

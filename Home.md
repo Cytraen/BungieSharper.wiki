@@ -1,9 +1,7 @@
 Welcome to the BungieSharper wiki!
 
 ## Getting Started
-BungieSharper supports .NET 5.0.  
-Older versions additionally support .NET Standard 2.0/2.1 and .NET Core 2.1/3.1
-- This guide is only for the newest versions, you'll want to look in the page history for guides on older versions.
+BungieSharper supports .NET 6.0.  
 
 BungieSharper is available on [NuGet,](https://www.nuget.org/packages/BungieSharper) [GitHub Packages,](https://github.com/ashakoor/BungieSharper/packages/) [the releases page](https://github.com/ashakoor/BungieSharper/releases) or as artifacts from [GH Actions.](https://github.com/ashakoor/BungieSharper/actions/workflows/main.yml)
 

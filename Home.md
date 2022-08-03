@@ -11,7 +11,7 @@ BungieSharper is available on [NuGet,](https://www.nuget.org/packages/BungieShar
   - You **must** pass an API key. You can get one [here.](https://www.bungie.net/en/Application/)
 - Create a new instance of `BungieSharper.Client.BungieApiClient`, passing the `BungieClientConfig` in the constructor
 - Use `{BungieApiClient instance}.Api.{endpoint name}`
-  - e.g. `bungieClient.Api.Destiny2_SearchDestinyPlayer`
+  - e.g. `bungieClient.Api.Destiny2_SearchDestinyPlayer(...)`
 
 From this point on, [Bungie's documentation](https://bungie-net.github.io/multi/index.html) is pretty much all you'll need.  
 For completeness, BungieSharper also includes Bungie's documentation in the docstrings.

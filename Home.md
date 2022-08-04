@@ -1,9 +1,7 @@
 Welcome to the BungieSharper wiki!
 
 ## Getting Started
-BungieSharper supports .NET 6.0.  
-
-BungieSharper is available on [NuGet,](https://www.nuget.org/packages/BungieSharper) [GitHub Packages,](https://github.com/ashakoor/BungieSharper/packages/) [the releases page](https://github.com/ashakoor/BungieSharper/releases) or as artifacts from [GH Actions.](https://github.com/ashakoor/BungieSharper/actions/workflows/main.yml)
+BungieSharper supports .NET 6.0 and is available on [NuGet,](https://www.nuget.org/packages/BungieSharper) [GitHub Packages,](https://github.com/ashakoor/BungieSharper/packages/) [the releases page](https://github.com/ashakoor/BungieSharper/releases) or as artifacts from [GH Actions.](https://github.com/ashakoor/BungieSharper/actions/workflows/main.yml)
 
 ### Usage:
 - Add a reference to BungieSharper from your project.
@@ -15,3 +13,24 @@ BungieSharper is available on [NuGet,](https://www.nuget.org/packages/BungieShar
 
 From this point on, [Bungie's documentation](https://bungie-net.github.io/multi/index.html) is pretty much all you'll need.  
 For completeness, BungieSharper also includes Bungie's documentation in the docstrings.
+
+### Sample code
+```csharp
+using BungieSharper.Client;
+using BungieSharper.Entities.Destiny;
+
+var bungieClient = new BungieApiClient(new BungieClientConfig
+{
+    ApiKey = Environment.GetEnvironmentVariable("BUNGIE_API_KEY") ?? throw new NotImplementedException("You need an API key"),
+    UserAgent = "BungieSharperSample/0.1.0",
+    // Optional, only needed for OAuth
+    // OAuthClientId = 0,
+    // OAuthClientSecret = ""
+});
+
+var profile = await bungieClient.Api.Destiny2_GetProfile(
+    4611686018467948914,
+    BungieSharper.Entities.BungieMembershipType.TigerSteam,
+    new List<DestinyComponentType>() { DestinyComponentType.Profiles }
+    );
+```

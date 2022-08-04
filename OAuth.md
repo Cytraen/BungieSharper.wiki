@@ -2,7 +2,7 @@
 
 You must set your application's OAuth status to "Confidential" or "Public" on the [Bungie applications page.](https://www.bungie.net/en/Application/)  
 Pass the client ID (and client secret for Confidential clients) to the `BungieClientConfig`.  
-Your API key, client ID, client secret, and access tokens must all be from the same application.
+Your API key, tokens, client ID, and [optional] client secret must all be from the same application.
 
 ## OAuth flow
 

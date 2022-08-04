@@ -1,10 +1,11 @@
-# OAuth
+## Setting up your client for OAuth
 
 You must set your application's OAuth status to "Confidential" or "Public" on the [Bungie applications page.](https://www.bungie.net/en/Application/)  
-Pass the client ID (and client secret for Confidential clients) in the `BungieClientConfig`.  
+Pass the client ID (and client secret for Confidential clients) to the `BungieClientConfig`.  
 Your API key, client ID, client secret, and access tokens must all be from the same application.
 
-The OAuth flow goes like this:
+## OAuth flow
+
 1. Send your user to the authorization page on Bungie.net.
    - The URL is `https://www.bungie.net/en/OAuth/Authorize` with 2-3 query parameters
       - `response_type=code` - will never be changed for the purposes of the Bungie API

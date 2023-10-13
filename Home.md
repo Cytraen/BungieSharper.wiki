@@ -1,7 +1,7 @@
 Welcome to the BungieSharper wiki!
 
 ## Getting Started
-BungieSharper targets .NET 6.0 and .NET 8.0, and is available on [NuGet,](https://www.nuget.org/packages/BungieSharper) [GitHub Packages,](https://github.com/Cytraen/BungieSharper/packages/) [the releases page](https://github.com/ashakoor/BungieSharper/releases) or as artifacts from [GH Actions.](https://github.com/Cytraen/BungieSharper/actions/workflows/main.yml)
+BungieSharper targets .NET 6.0 and .NET 8.0, and is available on [NuGet](https://www.nuget.org/packages/BungieSharper), [GitHub Packages](https://github.com/Cytraen/BungieSharper/packages/), [the releases page](https://github.com/ashakoor/BungieSharper/releases), or as artifacts from [GH Actions.](https://github.com/Cytraen/BungieSharper/actions/workflows/main.yml)
 
 ### Usage:
 - Add a reference to BungieSharper from your project.
